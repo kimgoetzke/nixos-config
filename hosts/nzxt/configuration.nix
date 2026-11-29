@@ -162,6 +162,7 @@
   programs.zsh.enable = userSettings.shells.isZshEnabled;
   virtualisation.docker.enable = userSettings.isDockerEnabled;
   ai.enable = true;
+  ladybird.enable = true;
 
   # Yet Another Nix Helper
   programs.nh = {
