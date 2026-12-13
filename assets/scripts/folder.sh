@@ -85,7 +85,7 @@ folder() {
     echo "/home/$NIX_USER/projects/coding-agent-configs"
     cd "/home/$NIX_USER/projects/coding-agent-configs"
     ;;
-  "vidi")
+  "vidi" | "vidimuga")
     echo "/home/$NIX_USER/projects/vidimuga"
     cd "/home/$NIX_USER/projects/vidimuga"
     ;;
