@@ -77,6 +77,7 @@
   programs.obs-studio.enable = true;
   zed.enable = true;
   zed.withDefaultConfig = true;
+  herdr.enable = true;
 
   # Settings
   gtk-settings.enable = true;

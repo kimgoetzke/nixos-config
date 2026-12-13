@@ -1,0 +1,9 @@
+# Herdr uses built-in defaults for settings not listed here.
+# Run `herdr --default-config` to see the available settings.
+# Run `herdr server reload-config` after editing this file.
+#
+onboarding = false
+
+[theme]
+name = "terminal"
+auto_switch = false

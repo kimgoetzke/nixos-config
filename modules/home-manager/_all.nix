@@ -24,6 +24,7 @@
     ./neovim.nix
     ./obsidian.nix
     ./zed.nix
+    ./herdr.nix
     ./mpv.nix
     ./blender.nix
   ];
