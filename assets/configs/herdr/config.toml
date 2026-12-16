@@ -7,3 +7,28 @@ onboarding = false
 [theme]
 name = "terminal"
 auto_switch = false
+
+[keys]
+prefix = "ctrl+\\"
+new_workspace = "prefix+t"
+close_workspace = "prefix+w"
+rename_workspace = "prefix+r"
+switch_workspace = "prefix+1..9"
+
+new_tab = "prefix+alt+t"
+close_tab = "prefix+alt+w"
+rename_tab = "prefix+alt+r"
+switch_tab = "prefix+alt+1..9"
+
+focus_agent = "prefix+ctrl+1..9"
+next_agent = "prefix+ctrl+n"
+
+# Moved off prefix+w, which now closes a workspace.
+workspace_picker = "prefix+f"
+
+# Unset: prefix+r now renames a workspace.
+resize_mode = ""
+
+# Unset: prefix+r now renames a workspace, and prefix+shift+r is deliberately left
+# free rather than restored. Use `herdr server reload-config` instead.
+reload_config = ""
