@@ -76,6 +76,7 @@ in {
           "browser.download.panel.shown" = true;
           "browser.download.useDownloadDir" = false;
           "devtools.chrome.enabled" = true;
+          "dom.webgpu.enabled" = true;
 
           # Extensions
           "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
