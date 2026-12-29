@@ -1,5 +1,10 @@
 {
   "layouts": {
+    "git-review": {
+      "space_marks": "color",
+      "pane_gaps": "off",
+      "sidebar_button": "hide"
+    },
     "main": {
       "space_marks": "color",
       "pane_gaps": "off",

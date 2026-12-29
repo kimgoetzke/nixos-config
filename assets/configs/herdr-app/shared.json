@@ -1,0 +1,4 @@
+{
+  "layout": "git-review",
+  "workspace.panels": ["files", "changes"]
+}
