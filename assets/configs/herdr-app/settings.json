@@ -1,6 +1,6 @@
 {
   "layouts": {
-    "git-review": {
+    "custom": {
       "space_marks": "color",
       "pane_gaps": "off",
       "sidebar_button": "hide"

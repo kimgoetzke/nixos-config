@@ -6,6 +6,7 @@ const actions = {
   t: "space.new",
   w: "space.close",
   r: "space.rename",
+  z: "pane.zoom",
   "alt-t": "tab.new",
   "alt-w": "tab.close",
   "alt-r": "tab.rename",
@@ -40,6 +41,6 @@ export default class Prefix extends View {
       .child(row("Space", "t new   w close   r rename   1–9 select"))
       .child(row("Tab · Alt", "t new   w close   r rename   1–9 select"))
       .child(row("Agent · Ctrl", "n next   1–9 select"))
-      .child(row("Picker", "f open   Esc cancel"));
+      .child(row("Other", "f picker   z zoom pane   Esc cancel"));
   }
 }

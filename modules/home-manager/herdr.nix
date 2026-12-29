@@ -19,6 +19,7 @@ in {
     home.packages = [
       pkgs.herdr
       pkgs.herdr-desktop
+      pkgs.python3 # For file Editor HTML previews
     ];
 
     home.activation.herdrBootstrapConfig = lib.hm.dag.entryAfter ["writeBoundary"] ''
@@ -31,13 +32,13 @@ in {
 
       installHerdrDefault ${./../../assets/configs/herdr/config.toml} herdr/config.toml
 
-      for mod in git-diff git-panel; do
-        for file in ${powerTools}/packages/"$mod"/mods/"$mod"/{mod.json,*.js,*.svg}; do
-          installHerdrDefault "$file" "herdr-app/mods/$mod/''${file##*/}"
-        done
-      done
+      # Include File Explorer's nested icons and keep installed mods editable.
+      run ${pkgs.rsync}/bin/rsync --recursive --mkpath --ignore-existing \
+        --chmod=Du+w,Fu+w --exclude='*.test.mjs' --exclude='icons/build.py' \
+        ${powerTools}/packages/{git-diff,git-panel,file-editor,file-explorer}/mods/* \
+        ${lib.escapeShellArg "${config.xdg.configHome}/herdr-app/mods/"}
 
-      for file in themes/stylix.json mods/prefix/{mod.json,main.js} layouts/git-review.json settings.json keys.json shared.json; do
+      for file in themes/stylix.json mods/prefix/{mod.json,main.js} layouts/custom.json settings.json keys.json shared.json; do
         installHerdrDefault ${desktopDefaults}/"$file" "herdr-app/$file"
       done
     '';

@@ -59,7 +59,8 @@
     "ctrl-shift-z": "pane.zoom",
     "ctrl-shift-l": "layout.switch",
     "f2": "tab.rename",
-    "shift-f2": "space.rename"
+    "shift-f2": "space.rename",
+    "cmd-z": "file-explorer.undo"
   },
   "terminal": {
     "ctrl-backspace": "send:\u0017",
@@ -71,5 +72,51 @@
     "ctrl-v": "terminal.paste_image",
     "ctrl-insert": "terminal.copy",
     "shift-insert": "terminal.paste"
+  },
+  "mod:file-explorer": {
+    "cmd-alt-c": "file-explorer.copy-path",
+    "cmd-alt-shift-c": "file-explorer.copy-relative-path",
+    "cmd-backspace": "file-explorer.delete",
+    "cmd-alt-n": "file-explorer.new-file",
+    "cmd-alt-shift-n": "file-explorer.new-folder",
+    "f2": "file-explorer.rename"
+  },
+  "mod:file-editor": {
+    "cmd-s": "file-editor.save",
+    "ctrl-w": "file-editor.close",
+    "cmd-w": "file-editor.close",
+    "cmd-f": "file-editor.find",
+    "cmd-alt-f": "file-editor.replace",
+    "cmd-g": "file-editor.find-next",
+    "cmd-shift-g": "file-editor.find-prev",
+    "escape": "file-editor.escape",
+    "cmd-shift-v": "file-editor.preview",
+    "ctrl-shift-v": "file-editor.preview",
+    "cmd-b": "file-editor.bold",
+    "cmd-i": "file-editor.italic",
+    "cmd-e": "file-editor.code",
+    "cmd-k": "file-editor.link",
+    "cmd-shift-x": "file-editor.strike",
+    "cmd-shift-8": "file-editor.bullets",
+    "cmd-shift-7": "file-editor.numbers",
+    "cmd-shift-9": "file-editor.tasks",
+    "cmd-/": "file-editor.comment",
+    "alt-up": "file-editor.line-up",
+    "alt-down": "file-editor.line-down",
+    "cmd-shift-d": "file-editor.duplicate",
+    "cmd-d": "file-editor.next-same",
+    "alt-f3": "file-editor.next-change",
+    "alt-shift-f3": "file-editor.prev-change",
+    "cmd-\\": "file-editor.split-right",
+    "cmd-alt-\\": "file-editor.other-side"
+  },
+  "mod:file-editor > Input": {
+    "cmd-f": "file-editor.find",
+    "ctrl-w": "file-editor.close",
+    "cmd-w": "file-editor.close",
+    "cmd-shift-v": "file-editor.preview",
+    "cmd-\\": "file-editor.split-right",
+    "cmd-alt-\\": "file-editor.other-side",
+    "ctrl-shift-v": "file-editor.preview"
   }
 }
