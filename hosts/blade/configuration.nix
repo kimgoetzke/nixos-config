@@ -88,12 +88,13 @@
   users.users.${userSettings.user} = {
     isNormalUser = true;
     description = userSettings.userName;
-    extraGroups = [
-      "networkmanager"
-      "wheel"
-      "docker"
-      "gamemode"
-    ];
+    extraGroups =
+      [
+        "networkmanager"
+        "wheel"
+        "gamemode"
+      ]
+      ++ lib.optional userSettings.isDockerEnabled "docker";
     shell = pkgs.${userSettings.defaultShell};
   };
 
