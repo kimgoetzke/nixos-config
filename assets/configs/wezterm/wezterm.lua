@@ -101,7 +101,7 @@ config.command_palette_font_size = 14
 
 -- General settings
 config.default_prog = { 'zsh', '--login' }
-config.enable_wayland = false
+config.enable_wayland = true
 config.cursor_blink_rate = 800
 config.colors.cursor_border = '#CED0D6'
 
