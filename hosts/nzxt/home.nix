@@ -99,6 +99,9 @@
   home.shellAliases = {
     c = "clear";
     fi = "file";
+    tson = "sudo /run/current-system/sw/bin/tailscale-ssh on";
+    tsoff = "sudo /run/current-system/sw/bin/tailscale-ssh off";
+    tsstatus = "tailscale-ssh status";
     nht = "nh os test ${userSettings.baseDirectory} -H default --diff=always";
     nhb = "nh os boot ${userSettings.baseDirectory} -H default --diff=always";
     nhs = "nh os switch ${userSettings.baseDirectory} -H default --diff=always";
