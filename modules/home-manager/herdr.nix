@@ -19,6 +19,7 @@ in {
     home.packages = [
       pkgs.herdr
       pkgs.herdr-desktop
+      pkgs.herdr-core
       pkgs.imagemagick # File editor image previews
       pkgs.python3 # File editor HTML previews
     ];
