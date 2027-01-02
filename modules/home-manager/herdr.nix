@@ -19,7 +19,8 @@ in {
     home.packages = [
       pkgs.herdr
       pkgs.herdr-desktop
-      pkgs.python3 # For file Editor HTML previews
+      pkgs.imagemagick # File editor image previews
+      pkgs.python3 # File editor HTML previews
     ];
 
     home.activation.herdrBootstrapConfig = lib.hm.dag.entryAfter ["writeBoundary"] ''
